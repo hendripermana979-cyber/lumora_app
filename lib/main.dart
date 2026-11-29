@@ -1490,7 +1490,7 @@ class SettingsScreen extends StatelessWidget {
                   title: const Text('Warna Solid Monokrom (#1C1C1E)',
                       style: TextStyle(fontSize: 13)),
                   trailing: provider.cardBgType == CardBgType.solidDark
-                      ? const Icon(CupertinoIcons.checkmark_alt,
+                       const Icon(CupertinoIcons.checkmark_alt,
                           color: Colors.white)
                       : null,
                   onTap: () => provider.setCardBackground(
@@ -1724,7 +1724,6 @@ class _EditorScreenState extends State<EditorScreen> {
     await Future.delayed(const Duration(milliseconds: 900));
     if (mounted) setState(() => _isProcessing = false);
   }
-
   void _exportMedia() {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
@@ -1734,7 +1733,6 @@ class _EditorScreenState extends State<EditorScreen> {
       ),
     );
   }
-
   List<double> _buildEnhancementColorMatrix() {
     final double modeContrast = switch (_selectedMode) {
       'HD' => 1.12,
@@ -1749,7 +1747,6 @@ class _EditorScreenState extends State<EditorScreen> {
       'GAME' => 1.38,
       _ => 1.15,
     };
-
     final double contrast = modeContrast * _gamma;
     final double offset =
         (_brightness - _darkness) * 120 + (1 - contrast) * 128;
@@ -1966,7 +1963,6 @@ class _EditorScreenState extends State<EditorScreen> {
       ),
     );
   }
-
   Widget _labelChip(String text) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
