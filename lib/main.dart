@@ -1884,14 +1884,15 @@ class _EditorScreenState extends State<EditorScreen> {
                                 ),
                               ),
                             ),
-                        ],
-                      ),
-                    );
-                  },
+                          ],
+                        ),
+                      );
+                    },
+                  ),
                 ),
               ),
             ),
-          ),
+        
           LiquidGlassContainer(
             borderRadius: 28,
             margin: const EdgeInsets.fromLTRB(14, 4, 14, 18),
@@ -1934,6 +1935,7 @@ class _EditorScreenState extends State<EditorScreen> {
                     },
                   ),
                 ),
+              
                 const SizedBox(height: 14),
                 _buildManualSlider(
                   label: 'Gamma',
@@ -1963,6 +1965,7 @@ class _EditorScreenState extends State<EditorScreen> {
       ),
     );
   }
+  
   Widget _labelChip(String text) {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
@@ -2002,12 +2005,14 @@ class _EditorScreenState extends State<EditorScreen> {
             child: Slider(value: value, min: min, max: max, onChanged: onChanged),
           ),
         ),
+        
         SizedBox(
           width: 38,
           child: Text(
             value.toStringAsFixed(2),
             textAlign: TextAlign.right,
             style: const TextStyle(fontSize: 10, color: Color(0xFF8E8E93)),
+         
           ),
         ),
       ],
