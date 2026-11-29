@@ -52,11 +52,11 @@ jobs:
             echo "Lewati flutter_launcher_icons: assets/app_icon.png belum ditemukan"
           fi
 
-      - name: Build APK debug
-        run: flutter build apk --debug
+      - name: Build APK Release
+        run: flutter build apk --release
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: LUMORA-Release-APK
-          path: build/app/outputs/flutter-apk/app-debug.apk
+          path: build/app/outputs/flutter-apk/app-release.apk
