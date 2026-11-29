@@ -31,7 +31,7 @@ void main() {
 }
 
 // ============================================================================
-// 1. STATE MANAGEMENT (BACKGROUND & PROFIL LOKAL)
+// 1. STATE MANAGEMENT (BACKGROUND)
 // ============================================================================
 enum HomeBgType { defaultBlack, image, video }
 enum CardBgType { liquidGlass, solidDark, image }
